@@ -108,6 +108,7 @@ export default function RootLayout({
     <html lang="fr">
       <head>
         <JsonLd data={organizationSchema} />
+        <script src="https://mesure.timevo.io/api/script.js" data-site-id="f4f9f4837f4a" defer />
       </head>
       <body className={inter.className}>
         <Header />
