@@ -186,12 +186,12 @@ export default async function GuidePage({ params }: PageProps) {
 
           {/* Nos services */}
           <div className="mt-12 pt-8 border-t border-gray-200">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">Nos services dans l'Yonne</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-6">Adoucisseur dans l'Yonne : voir aussi</h2>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
                 { href: "/adoucisseur", title: "Installation d'adoucisseur", desc: "Pose complète et mise en service" },
                 { href: "/entretien-adoucisseur", title: "Entretien d'adoucisseur", desc: "Maintenance et révision régulière" },
-                { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Intervention rapide en cas de panne" },
+                { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Trouver un professionnel en cas de panne" },
                 { href: "/osmoseur-yonne", title: "Osmoseur et filtration", desc: "Filtrez PFAS, pesticides et nitrates" },
               ].map((service) => (
                 <Link

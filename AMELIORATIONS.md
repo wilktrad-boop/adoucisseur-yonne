@@ -296,7 +296,6 @@ export function Analytics() {
 ### Priorité MOYENNE
 
 #### 1. Rate limiting
-- Ajouter un rate limiting sur l'API `/api/contact`
 - Protection contre le spam
 
 #### 2. Validation renforcée

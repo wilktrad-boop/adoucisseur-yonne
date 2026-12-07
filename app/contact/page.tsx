@@ -1,19 +1,19 @@
 import { Metadata } from "next";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact - Devis gratuit adoucisseur d'eau dans l'Yonne",
   description:
-    "Contactez-nous pour un devis gratuit d'adoucisseur d'eau dans l'Yonne. Installation, entretien, dépannage. Disponible à Auxerre, Sens, Joigny, Avallon, Migennes et tout le 89.",
+    "Demandez jusqu'à 3 devis gratuits d'adoucisseur d'eau dans l'Yonne : installation, entretien, dépannage. Auxerre, Sens, Joigny, Avallon, Migennes et tout le 89.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
     title: "Contact - Devis gratuit adoucisseur d'eau dans l'Yonne",
     description:
-      "Contactez-nous pour un devis gratuit d'adoucisseur d'eau dans l'Yonne.",
+      "Demandez jusqu'à 3 devis gratuits d'adoucisseur d'eau dans l'Yonne.",
     url: `${siteConfig.domain}/contact`,
   },
 };
@@ -27,26 +27,17 @@ export default function ContactPage() {
           Contactez-nous
         </h1>
         <p className="text-lg text-gray-700 text-center mb-12 max-w-2xl mx-auto">
-          Vous avez des questions sur l'installation, l'entretien ou le dépannage d'un adoucisseur
-          d'eau dans l'Yonne ? Remplissez le formulaire ci-dessous et nous vous contacterons
-          rapidement pour répondre à vos questions et vous proposer un devis gratuit.
+          Un projet d'installation, d'entretien ou de dépannage d'adoucisseur d'eau dans l'Yonne ?
+          Décrivez-le dans le formulaire ci-dessous : votre demande est transmise à des
+          professionnels de votre secteur, qui vous proposent leurs devis gratuits.
         </p>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="flex flex-col gap-12">
           <div>
             <h2 className="text-2xl font-semibold text-gray-900 mb-6">
               Informations de contact
             </h2>
             <div className="space-y-4">
-              <div>
-                <h3 className="font-semibold text-gray-900 mb-2">Téléphone</h3>
-                <a
-                  href={`tel:${siteConfig.contact.phone}`}
-                  className="text-primary-600 hover:text-primary-700"
-                >
-                  {siteConfig.contact.phone}
-                </a>
-              </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-2">Email</h3>
                 <a
@@ -65,11 +56,11 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="bg-white p-8 rounded-lg shadow-lg">
+          <div className="order-first bg-white p-8 rounded-lg shadow-lg">
             <h2 className="text-2xl font-semibold text-gray-900 mb-6">
-              Formulaire de contact
+              Demande de devis gratuite
             </h2>
-            <LeadForm />
+            <DevisWidget refererCode="contact" />
           </div>
         </div>
       </div>

@@ -66,7 +66,7 @@ export default function RelatedServices({ currentService }: RelatedServicesProps
   return (
     <div className="bg-gray-50 rounded-lg p-6 md:p-8 border border-gray-200">
       <h2 className="text-2xl font-bold text-gray-900 mb-6">
-        Nos autres services
+        Voir aussi
       </h2>
       <ul className="space-y-4">
         {otherServices.map((service) => (

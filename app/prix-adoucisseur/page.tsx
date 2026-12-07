@@ -1,21 +1,21 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import RelatedServices from "@/components/RelatedServices";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Prix adoucisseur d'eau dans l'Yonne - Devis gratuit",
   description:
-    "Tarifs et prix d'un adoucisseur d'eau dans l'Yonne. Devis gratuit pour l'installation, l'entretien et le dépannage. Informations sur les coûts à Auxerre, Sens, Joigny, Avallon et tout le 89.",
+    "Prix d'un adoucisseur d'eau dans l'Yonne : coûts d'installation, d'entretien et de dépannage. Jusqu'à 3 devis gratuits à Auxerre, Sens, Joigny et tout le 89.",
   alternates: {
     canonical: "/prix-adoucisseur",
   },
   openGraph: {
     title: "Prix adoucisseur d'eau dans l'Yonne - Devis gratuit",
     description:
-      "Tarifs et prix d'un adoucisseur d'eau dans l'Yonne. Devis gratuit et personnalisé.",
+      "Tarifs et prix d'un adoucisseur d'eau dans l'Yonne. Comparez jusqu'à 3 devis gratuits.",
     url: `${siteConfig.domain}/prix-adoucisseur`,
   },
 };
@@ -204,11 +204,11 @@ export default function PrixPage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Devis adoucisseur dans l'Yonne : où établissons-nous des devis ?
+              Devis adoucisseur dans l'Yonne : prix selon votre commune
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Nous établissons des devis gratuits dans tout le département de l'Yonne. La dureté
+                Vous pouvez demander des devis gratuits dans tout le département de l'Yonne. La dureté
                 de l'eau varie selon les communes, ce qui influence le dimensionnement et le prix
                 de votre adoucisseur :
               </p>
@@ -248,15 +248,14 @@ export default function PrixPage() {
       <Section className="bg-gray-50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">
-            Obtenez un devis gratuit personnalisé
+            Comparez les devis gratuitement
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Remplissez le formulaire ci-dessous pour recevoir un devis gratuit et personnalisé
-            pour votre adoucisseur d'eau dans l'Yonne. Nous vous contacterons rapidement avec une
-            estimation précise.
+            Remplissez le formulaire ci-dessous pour recevoir jusqu'à 3 devis gratuits de
+            professionnels de l'Yonne, adaptés à votre commune et à votre foyer.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="prix" />
           </div>
         </div>
       </Section>

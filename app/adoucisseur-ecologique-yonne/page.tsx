@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQ from "@/components/FAQ";
@@ -32,14 +32,13 @@ const serviceSchema = {
     "@type": "HomeAndConstructionBusiness",
     name: siteConfig.name,
     url: siteConfig.domain,
-    telephone: departementConfig.contact.phone,
   },
   areaServed: {
     "@type": "AdministrativeArea",
     name: `${departementConfig.departementName} (${departementConfig.departementNumber})`,
   },
   description:
-    "Installation d'adoucisseurs d'eau écologiques sans sel dans l'Yonne : CO2, magnétique, électronique.",
+    "Mise en relation avec des installateurs d'adoucisseurs d'eau écologiques sans sel dans l'Yonne : CO2, magnétique, électronique.",
 };
 
 const faqItems = [
@@ -61,12 +60,12 @@ const faqItems = [
   {
     question: "Quel adoucisseur écologique choisir dans l'Yonne ?",
     answer:
-      "Avec une dureté de 23 à 38 TH dans l'Yonne, nous recommandons l'adoucisseur au CO2 pour une efficacité comparable à la résine sans les inconvénients écologiques. Pour un budget limité, un dispositif électronique peut atténuer le tartre mais ne traitera pas l'eau en profondeur. Contactez-nous pour un diagnostic gratuit adapté à votre situation.",
+      "Avec une dureté de 23 à 38 TH dans l'Yonne, nous recommandons l'adoucisseur au CO2 pour une efficacité comparable à la résine sans les inconvénients écologiques. Pour un budget limité, un dispositif électronique peut atténuer le tartre mais ne traitera pas l'eau en profondeur. Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur pour choisir la solution adaptée.",
   },
   {
     question: "Un adoucisseur écologique filtre-t-il les PFAS ?",
     answer:
-      "Non. Aucun adoucisseur, qu'il soit classique ou écologique, ne filtre les PFAS ni les pesticides. Pour filtrer ces polluants (notamment à Auxerre), il faut un osmoseur à osmose inverse en complément. Nous proposons des installations combinées adoucisseur écologique + osmoseur.",
+      "Non. Aucun adoucisseur, qu'il soit classique ou écologique, ne filtre les PFAS ni les pesticides. Pour filtrer ces polluants (notamment à Auxerre), il faut un osmoseur à osmose inverse en complément. Des installateurs de votre secteur peuvent vous proposer une installation combinée adoucisseur écologique + osmoseur.",
   },
 ];
 
@@ -371,7 +370,7 @@ export default function AdoucisseurEcologiquePage() {
       {/* Services liés */}
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">Nos autres services</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Autres solutions et services</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { href: "/adoucisseur", title: "Adoucisseur classique", desc: "Installation résine échangeuse d'ions" },
@@ -413,11 +412,11 @@ export default function AdoucisseurEcologiquePage() {
               Devis gratuit pour un adoucisseur écologique
             </h2>
             <p className="text-center text-gray-600 mb-8">
-              CO2, magnétique ou classique — nous analysons votre eau et vous recommandons
-              la solution la plus adaptée. Réponse sous 24h.
+              CO2, magnétique ou classique : comparez gratuitement jusqu'à 3 devis de
+              professionnels de l'Yonne pour choisir la solution adaptée à votre eau.
             </p>
             <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
-              <LeadForm />
+              <DevisWidget refererCode="ecologique" />
             </div>
           </div>
         </Section>

@@ -55,7 +55,7 @@ Pour choisir le bon adoucisseur, il est recommandé de faire appel à un profess
 - Évaluer vos besoins réels
 - Vous proposer une solution adaptée à votre budget
 
-Contactez-nous pour un devis gratuit et personnalisé dans l'Yonne.
+Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne pour choisir votre adoucisseur.
     `.trim(),
   },
   {
@@ -122,7 +122,7 @@ Pour un entretien complet et professionnel, faites appel à un spécialiste qui 
 - Ajuster les réglages si nécessaire
 - Vous conseiller sur les bonnes pratiques
 
-Contactez-nous pour programmer l'entretien de votre adoucisseur dans l'Yonne.
+Demandez des devis gratuits à des professionnels de l'Yonne pour l'entretien de votre adoucisseur.
     `.trim(),
   },
   {
@@ -177,7 +177,7 @@ Pour un adoucisseur à 1500€ :
 
 ## Conclusion
 
-Un adoucisseur d'eau est un investissement rentable qui vous fait économiser de l'argent tout en améliorant votre confort quotidien. Contactez-nous pour un devis gratuit dans l'Yonne.
+Un adoucisseur d'eau est un investissement rentable qui vous fait économiser de l'argent tout en améliorant votre confort quotidien. Comparez gratuitement jusqu'à 3 devis d'installateurs de l'Yonne.
     `.trim(),
   },
 ];

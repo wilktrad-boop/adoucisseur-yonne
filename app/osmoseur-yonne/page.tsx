@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumb from "@/components/Breadcrumb";
 import { siteConfig } from "@/config/site";
@@ -10,7 +10,7 @@ import { departementConfig } from "@/config/departement";
 export const metadata: Metadata = {
   title: "Osmoseur et filtration de l'eau dans l'Yonne (89) — Devis gratuit",
   description:
-    "Installation d'osmoseurs et systèmes de filtration complète dans l'Yonne. Filtre PFAS, pesticides, nitrates et calcaire. Solution recommandée après l'alerte eau d'Auxerre. Devis gratuit.",
+    "Osmoseur et filtration complète dans l'Yonne : PFAS, pesticides, nitrates, calcaire. Solution recommandée après l'alerte eau d'Auxerre. Jusqu'à 3 devis gratuits.",
   alternates: {
     canonical: "/osmoseur-yonne",
   },
@@ -27,9 +27,8 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: siteConfig.name,
   description:
-    "Installation et entretien d'osmoseurs et systèmes de filtration d'eau dans l'Yonne. Intervention à Auxerre, Sens, Joigny, Avallon et tout le 89.",
+    "Mise en relation avec des installateurs d'osmoseurs et de systèmes de filtration d'eau dans l'Yonne : Auxerre, Sens, Joigny, Avallon et tout le 89.",
   url: `${siteConfig.domain}/osmoseur-yonne`,
-  telephone: departementConfig.contact.phone,
   email: departementConfig.contact.email,
   address: {
     "@type": "PostalAddress",
@@ -93,7 +92,7 @@ const faqSchema = {
       name: "Combien de temps dure l'installation d'un osmoseur ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "L'installation d'un osmoseur sous-évier prend en général 1 à 2 heures. Le technicien raccorde l'osmoseur sur l'arrivée d'eau froide sous l'évier, pose un robinet dédié et raccorde l'évacuation. Aucun travaux importants ne sont nécessaires.",
+        text: "L'installation d'un osmoseur sous-évier prend en général 1 à 2 heures. L'installateur raccorde l'osmoseur sur l'arrivée d'eau froide sous l'évier, pose un robinet dédié et raccorde l'évacuation. Aucun travaux importants ne sont nécessaires.",
       },
     },
   ],
@@ -300,7 +299,7 @@ export default function OsmoseurYonnePage() {
       <Section className="py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-gray-900 mb-8">
-            Nos prestations dans l&apos;{departementConfig.departementName}
+            Osmoseur et filtration dans l&apos;{departementConfig.departementName} : les solutions
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
@@ -411,11 +410,11 @@ export default function OsmoseurYonnePage() {
               },
               {
                 q: "Quel est le prix d'un osmoseur dans l'Yonne ?",
-                r: "Un osmoseur sous-évier coûte entre 300€ et 800€ selon le modèle, plus 150€ à 300€ d'installation. L'entretien annuel représente 80 à 150€. Contactez-nous pour un devis gratuit.",
+                r: "Un osmoseur sous-évier coûte entre 300€ et 800€ selon le modèle, plus 150€ à 300€ d'installation. L'entretien annuel représente 80 à 150€. Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne.",
               },
               {
                 q: "Combien de temps dure l'installation ?",
-                r: "L'installation d'un osmoseur sous-évier prend 1 à 2 heures. Le technicien raccorde l'osmoseur sur l'arrivée d'eau froide, pose un robinet dédié et raccorde l'évacuation. Aucun gros travaux.",
+                r: "L'installation d'un osmoseur sous-évier prend 1 à 2 heures. L'installateur raccorde l'osmoseur sur l'arrivée d'eau froide, pose un robinet dédié et raccorde l'évacuation. Aucun gros travaux.",
               },
             ].map((item) => (
               <details
@@ -439,13 +438,13 @@ export default function OsmoseurYonnePage() {
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Nos autres services dans l&apos;Yonne
+            Autres solutions et services dans l&apos;Yonne
           </h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { href: "/adoucisseur", title: "Installation adoucisseur", desc: "Protégez vos canalisations du calcaire" },
               { href: "/entretien-adoucisseur", title: "Entretien", desc: "Maintenance et révision régulière" },
-              { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Intervention rapide en cas de panne" },
+              { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Trouver un professionnel en cas de panne" },
               { href: "/prix-adoucisseur", title: "Prix et devis", desc: "Tarifs transparents et devis gratuit" },
             ].map((service) => (
               <Link
@@ -485,11 +484,11 @@ export default function OsmoseurYonnePage() {
               Devis gratuit pour votre osmoseur dans l&apos;Yonne
             </h2>
             <p className="text-center text-gray-600 mb-8">
-              Osmoseur seul, adoucisseur seul ou combinaison des deux — nous vous conseillons la
-              solution adaptée à votre eau et votre logement. Réponse sous 24h.
+              Osmoseur seul, adoucisseur seul ou combinaison des deux : comparez gratuitement
+              jusqu&apos;à 3 devis de professionnels de l&apos;Yonne, adaptés à votre eau et à votre logement.
             </p>
             <div className="bg-white p-8 rounded-xl shadow-lg">
-              <LeadForm />
+              <DevisWidget refererCode="osmoseur" />
             </div>
           </div>
         </Section>

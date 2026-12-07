@@ -5,7 +5,7 @@ export const siteConfig = {
   name: departementConfig.siteName,
   domain: departementConfig.domain,
   description:
-    "Installation et entretien d'adoucisseurs d'eau dans le département de l'Yonne. Devis gratuit pour Auxerre, Sens, Joigny, Avallon et tout le 89.",
+    "Adoucisseur d'eau dans l'Yonne : comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur. Auxerre, Sens, Joigny, Avallon et tout le 89.",
   contact: departementConfig.contact,
   departement: departementConfig,
 };
@@ -32,7 +32,7 @@ export const villes: Ville[] = [
     zone: "Centre Yonne",
     image: "/technicien_hero_bg.jpg",
     metaDescription:
-      "Adoucisseur d'eau à Auxerre (89000) — eau calcaire 25-35 TH et alerte PFAS. Installation, entretien et dépannage. Devis gratuit sous 24h.",
+      "Adoucisseur d'eau à Auxerre (89000) — eau calcaire 25-35 TH et alerte PFAS. Installation, entretien et dépannage. Comparez jusqu'à 3 devis gratuits.",
     quartiers: [
       "Centre-ville",
       "Les Conches",
@@ -66,7 +66,7 @@ export const villes: Ville[] = [
       {
         question: "Adoucisseur ou osmoseur à Auxerre : lequel choisir ?",
         answer:
-          "Ces deux appareils répondent à des besoins différents. L'adoucisseur traite le calcaire (dureté 25-35 TH) pour protéger vos canalisations et appareils ménagers. L'osmoseur filtre les contaminants chimiques (PFAS, pesticides, nitrates) pour produire une eau de boisson de qualité. Face à la situation d'Auxerre, de nombreux foyers optent pour la combinaison des deux solutions. Nous proposons des devis gratuits pour les deux types d'installation.",
+          "Ces deux appareils répondent à des besoins différents. L'adoucisseur traite le calcaire (dureté 25-35 TH) pour protéger vos canalisations et appareils ménagers. L'osmoseur filtre les contaminants chimiques (PFAS, pesticides, nitrates) pour produire une eau de boisson de qualité. Face à la situation d'Auxerre, de nombreux foyers optent pour la combinaison des deux solutions. Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur, pour l'un ou l'autre appareil ou pour les deux.",
       },
     ],
   },
@@ -77,7 +77,7 @@ export const villes: Ville[] = [
     zone: "Nord Yonne",
     image: "/technicien_hero_bg.jpg",
     metaDescription:
-      "Installation et entretien d'adoucisseurs d'eau à Sens. Prenez rendez-vous avec un expert local dans l'Yonne.",
+      "Installation et entretien d'adoucisseurs d'eau à Sens (89100). Comparez jusqu'à 3 devis gratuits d'installateurs de l'Yonne.",
     quartiers: [
       "Centre historique",
       "Champbertrand",
@@ -127,7 +127,7 @@ export const villes: Ville[] = [
     zone: "Sud Yonne",
     image: "/technicien_hero_bg.jpg",
     metaDescription:
-      "Installation et entretien d'adoucisseurs d'eau à Avallon. Intervention rapide dans tout le sud de l'Yonne.",
+      "Installation et entretien d'adoucisseurs d'eau à Avallon. Jusqu'à 3 devis gratuits de professionnels du sud de l'Yonne.",
     quartiers: [
       "Centre-ville",
       "La Morlande",
@@ -221,7 +221,7 @@ export const villes: Ville[] = [
     zone: "Nord Yonne",
     image: "/technicien_hero_bg.jpg",
     metaDescription:
-      "Installation et entretien d'adoucisseurs d'eau à Villeneuve-sur-Yonne. Service réactif dans tout le nord du département.",
+      "Installation et entretien d'adoucisseurs d'eau à Villeneuve-sur-Yonne. Jusqu'à 3 devis gratuits d'installateurs du nord de l'Yonne.",
     quartiers: [
       "Centre-ville",
       "Les Clairions",

@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQ from "@/components/FAQ";
@@ -60,7 +60,6 @@ export default async function VillePage({ params }: PageProps) {
     name: siteConfig.name,
     description: `Installation et entretien d'adoucisseurs d'eau à ${ville.nom}, ${departementConfig.departementName}.`,
     url: `${siteConfig.domain}/villes/${ville.slug}`,
-    telephone: departementConfig.contact.phone,
     email: departementConfig.contact.email,
     address: {
       "@type": "PostalAddress",
@@ -143,8 +142,8 @@ export default async function VillePage({ params }: PageProps) {
               </h2>
               <div className="text-gray-700 space-y-4">
                 <p>
-                  Nous intervenons dans tous les quartiers de {ville.nom} pour l'installation et
-                  l'entretien d'adoucisseurs d'eau :
+                  La demande de devis couvre tous les quartiers de {ville.nom}, pour l'installation
+                  ou l'entretien d'un adoucisseur d'eau :
                 </p>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mt-4">
                   {ville.quartiers.map((quartier, index) => (
@@ -157,8 +156,8 @@ export default async function VillePage({ params }: PageProps) {
                   ))}
                 </div>
                 <p className="text-sm text-gray-600 mt-4">
-                  Vous habitez dans un autre quartier ? Contactez-nous, nous intervenons dans toute
-                  la commune de {ville.nom}.
+                  Vous habitez dans un autre quartier ? La demande est ouverte à toute la commune
+                  de {ville.nom}.
                 </p>
               </div>
             </section>
@@ -210,11 +209,11 @@ export default async function VillePage({ params }: PageProps) {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Nos services à {ville.nom}
+              Adoucisseur à {ville.nom} : vos besoins
             </h2>
             <p className="text-gray-700 mb-6">
-              Nous proposons une gamme complète de services pour votre adoucisseur d'eau à{" "}
-              {ville.nom} :
+              Demandez des devis à des installateurs de votre secteur pour votre adoucisseur d'eau
+              à {ville.nom} :
             </p>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
@@ -233,7 +232,7 @@ export default async function VillePage({ params }: PageProps) {
                 {
                   href: "/depannage-adoucisseur",
                   title: "Dépannage & réparation",
-                  description: "Intervention rapide en cas de panne ou de dysfonctionnement.",
+                  description: "Diagnostic et remise en état en cas de panne ou de dysfonctionnement.",
                   icon: "⚡",
                 },
                 {
@@ -260,19 +259,19 @@ export default async function VillePage({ params }: PageProps) {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Intervention rapide à {ville.nom}
+              Comment se passe votre demande à {ville.nom}
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Nos professionnels partenaires interviennent rapidement à {ville.nom} et dans tout
-                le département pour répondre à vos besoins :
+                Une seule demande suffit pour recevoir les devis de professionnels intervenant à
+                {" "}{ville.nom} :
               </p>
               <div className="bg-primary-50 p-6 rounded-lg">
                 <ul className="list-disc list-inside space-y-2">
-                  <li>Devis gratuit et personnalisé sous 24-48h</li>
-                  <li>Installation planifiée selon vos disponibilités</li>
-                  <li>Intervention d'urgence disponible pour les pannes critiques</li>
-                  <li>Service client disponible pour répondre à vos questions</li>
+                  <li>Jusqu'à 3 devis gratuits et sans engagement</li>
+                  <li>Des installateurs de votre secteur, qui vous recontactent directement</li>
+                  <li>Installation planifiée avec le professionnel que vous retenez</li>
+                  <li>En cas de panne, précisez l'urgence dans votre demande</li>
                 </ul>
               </div>
             </div>
@@ -286,33 +285,6 @@ export default async function VillePage({ params }: PageProps) {
               <FAQ items={ville.faq} />
             </section>
           )}
-
-          {ville.referencesLocales && ville.referencesLocales.length > 0 && (
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                Nos références à {ville.nom}
-              </h2>
-              <div className="text-gray-700 space-y-4">
-                <p>
-                  Nous avons déjà réalisé de nombreuses installations et interventions à {ville.nom} :
-                </p>
-                <div className="bg-green-50 border-l-4 border-green-500 p-6 rounded-lg">
-                  <ul className="space-y-3">
-                    {ville.referencesLocales.map((reference, index) => (
-                      <li key={index} className="flex items-start">
-                        <span className="text-green-600 mr-2">✓</span>
-                        <span>{reference}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <p className="text-sm text-gray-600 italic">
-                  Ces références témoignent de notre expérience et de notre connaissance du terrain
-                  à {ville.nom}.
-                </p>
-              </div>
-            </section>
-          )}
         </div>
       </Section>
 
@@ -322,11 +294,11 @@ export default async function VillePage({ params }: PageProps) {
             Demander un devis pour un adoucisseur à {ville.nom}
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Remplissez le formulaire ci-dessous pour recevoir un devis gratuit et personnalisé
-            pour votre adoucisseur d'eau à {ville.nom}. Nous vous contacterons rapidement.
+            Remplissez le formulaire ci-dessous pour comparer jusqu'à 3 devis gratuits de
+            professionnels intervenant à {ville.nom}.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm villePreselectionnee={ville.nom} />
+            <DevisWidget refererCode={`ville-${ville.slug}`} />
           </div>
         </div>
       </Section>

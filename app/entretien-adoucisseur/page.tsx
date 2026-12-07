@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
@@ -10,14 +10,14 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Entretien adoucisseur d'eau dans l'Yonne (89) — Maintenance, révision, contrat",
   description:
-    "Entretien et révision d'adoucisseur dans l'Yonne : fréquence, coûts, contrat. Service professionnel à Auxerre, Sens, Joigny et dans tout le 89. Devis gratuit sous 24h.",
+    "Entretien et révision d'adoucisseur dans l'Yonne : fréquence, coûts, contrat. Devis gratuits de professionnels à Auxerre, Sens, Joigny et dans tout le 89.",
   alternates: {
     canonical: "/entretien-adoucisseur",
   },
   openGraph: {
     title: "Entretien adoucisseur d'eau dans l'Yonne (89) — Maintenance, révision, contrat",
     description:
-      "Entretien et révision d'adoucisseur dans l'Yonne. Auxerre, Sens, Joigny. Devis gratuit sous 24h.",
+      "Entretien et révision d'adoucisseur dans l'Yonne. Auxerre, Sens, Joigny. Jusqu'à 3 devis gratuits de professionnels du 89.",
     url: `${siteConfig.domain}/entretien-adoucisseur`,
   },
 };
@@ -31,7 +31,7 @@ const faqItems = [
   {
     question: "Combien coûte l'entretien d'un adoucisseur dans l'Yonne ?",
     answer:
-      "Un entretien annuel d'adoucisseur dans l'Yonne coûte généralement entre 80 € et 150 € selon le modèle et les interventions nécessaires. Un contrat d'entretien annuel est souvent plus avantageux et inclut les visites programmées plus une intervention d'urgence en cas de panne. Contactez-nous pour un devis gratuit.",
+      "Un entretien annuel d'adoucisseur dans l'Yonne coûte généralement entre 80 € et 150 € selon le modèle et les interventions nécessaires. Un contrat d'entretien annuel est souvent plus avantageux et inclut les visites programmées plus une intervention d'urgence en cas de panne. Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne.",
   },
   {
     question: "Quels sont les signes que mon adoucisseur dans l'Yonne doit être entretenu ?",
@@ -49,9 +49,9 @@ const faqItems = [
       "Oui. Même un adoucisseur neuf doit être entretenu dès la première année. Dans l'Yonne, la forte dureté de l'eau (23-38 TH) fatigue davantage la résine. Un premier entretien 6 à 12 mois après l'installation permet de vérifier les réglages, nettoyer la résine si nécessaire, et adapter la programmation à votre consommation réelle.",
   },
   {
-    question: "Dans quelles villes de l'Yonne intervenez-vous pour l'entretien ?",
+    question: "Peut-on demander un devis d'entretien partout dans l'Yonne ?",
     answer:
-      "Nous intervenons dans tout le département de l'Yonne : Auxerre, Sens, Joigny, Avallon, Migennes, Tonnerre, Monéteau, Villeneuve-sur-Yonne et toutes les communes du 89. Délai d'intervention sous 48-72h pour un entretien programmé, intervention rapide en cas d'urgence.",
+      "Oui, la demande de devis couvre tout le département de l'Yonne : Auxerre, Sens, Joigny, Avallon, Migennes, Tonnerre, Monéteau, Villeneuve-sur-Yonne et toutes les communes du 89. Elle est transmise à des professionnels de votre secteur.",
   },
 ];
 
@@ -62,7 +62,6 @@ const serviceSchema = {
   provider: {
     "@type": "HomeAndConstructionBusiness",
     name: siteConfig.name,
-    telephone: siteConfig.contact.phone,
     url: siteConfig.domain,
   },
   areaServed: {
@@ -70,7 +69,7 @@ const serviceSchema = {
     name: "Yonne",
   },
   description:
-    "Service d'entretien et de maintenance d'adoucisseurs d'eau dans le département de l'Yonne.",
+    "Mise en relation avec des professionnels de l'entretien et de la maintenance d'adoucisseurs d'eau dans le département de l'Yonne.",
 };
 
 const faqSchema = {
@@ -101,8 +100,8 @@ export default function EntretienPage() {
         <p className="text-lg text-gray-700 max-w-3xl">
           Un entretien régulier est essentiel pour garantir le bon fonctionnement et la durée de vie
           de votre adoucisseur d'eau. Découvrez pourquoi l'entretien est important, à quelle
-          fréquence le réaliser, et comment notre service d'entretien professionnel peut vous
-          accompagner dans tout le département.
+          fréquence le réaliser, et comparez les devis de professionnels de l'Yonne — Auxerre,
+          Sens, Joigny, Avallon — pour une révision, un nettoyage ou un contrat d'entretien.
         </p>
       </Section>
 
@@ -277,11 +276,11 @@ export default function EntretienPage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Entretien adoucisseur dans l'Yonne : où intervenons-nous ?
+              Entretien adoucisseur dans l'Yonne : quelle fréquence selon votre commune ?
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Nous assurons l'entretien d'adoucisseurs d'eau dans tout le département de l'Yonne.
+                Des professionnels assurent l'entretien d'adoucisseurs d'eau dans tout le département de l'Yonne.
                 La dureté de l'eau varie selon les zones, ce qui influe sur la fréquence des
                 révisions recommandées :
               </p>
@@ -331,11 +330,11 @@ export default function EntretienPage() {
             Programmez l'entretien de votre adoucisseur
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Contactez-nous pour programmer l'entretien de votre adoucisseur d'eau dans l'Yonne. Nous
-            vous proposons un service professionnel adapté à vos besoins.
+            Demandez des devis gratuits pour l'entretien de votre adoucisseur d'eau dans l'Yonne :
+            votre demande est transmise à des professionnels de votre secteur.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="entretien" />
           </div>
         </div>
       </Section>

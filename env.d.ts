@@ -1,6 +1,4 @@
 declare namespace NodeJS {
-  interface ProcessEnv {
-    FORMSPREE_FORM_ID?: string;
-  }
+  // Aucune variable d'environnement propre au site pour l'instant.
+  interface ProcessEnv {}
 }
-

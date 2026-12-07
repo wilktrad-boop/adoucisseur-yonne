@@ -32,9 +32,6 @@ export default function MentionsLegalesPage() {
               <strong>Adresse :</strong> [À compléter]
             </p>
             <p>
-              <strong>Téléphone :</strong> {siteConfig.contact.phone}
-            </p>
-            <p>
               <strong>Email :</strong> {siteConfig.contact.email}
             </p>
           </section>

@@ -40,66 +40,90 @@ export default function PolitiqueConfidentialitePage() {
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">
-              2. Données collectées
+              2. Demandes de devis : qui collecte vos données
             </h2>
             <p>
-              Lors de l'utilisation du formulaire de contact, les données suivantes peuvent être
-              collectées :
+              Le formulaire de demande de devis affiché sur ce site est fourni et opéré par
+              ViteUnDevis.com (ForumConstruire SARL, La Teste-de-Buch), notre partenaire de mise en
+              relation. Les données que vous y saisissez (nom, prénom, adresse, code postal, ville,
+              téléphone, e-mail, description du projet) sont collectées directement par
+              ViteUnDevis.com : elles ne sont ni reçues ni conservées par {siteConfig.name}.
             </p>
-            <ul className="list-disc list-inside space-y-2 ml-4">
-              <li>Nom et prénom</li>
-              <li>Adresse email</li>
-              <li>Numéro de téléphone</li>
-              <li>Code postal et ville</li>
-              <li>Type de besoin (installation, entretien, dépannage, etc.)</li>
-              <li>Message libre</li>
-            </ul>
             <p>
-              Ces données sont collectées uniquement avec votre consentement explicite lors de
-              la soumission du formulaire.
+              ViteUnDevis.com transmet votre demande à des professionnels de votre secteur afin
+              qu'ils vous proposent leurs devis. Le traitement de ces données, leur durée de
+              conservation et l'exercice de vos droits sont décrits dans la{" "}
+              <a
+                href="https://www.viteundevis.com/societe/confidentialite.php"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-600 underline"
+              >
+                politique de confidentialité de ViteUnDevis.com
+              </a>
+              , qui indique aussi la{" "}
+              <a
+                href="https://www.viteundevis.com/societe/confidentialite.php#partenaires"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-600 underline"
+              >
+                liste des partenaires susceptibles de vous contacter
+              </a>
+              .
             </p>
           </section>
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">
-              3. Finalités du traitement
+              3. Consentement au contact téléphonique
             </h2>
             <p>
-              Les données personnelles collectées sont utilisées pour :
+              Conformément à la loi n° 2025-594 du 30 juin 2025, vous n'êtes contacté par téléphone
+              qu'après avoir coché, dans le formulaire, la case dédiée au consentement téléphonique.
+              Cette case n'est jamais pré-cochée et reste distincte de l'acceptation des conditions
+              d'utilisation. Vous pouvez retirer ce consentement à tout moment auprès de
+              ViteUnDevis.com. Vous pouvez également vous inscrire sur la liste d'opposition au
+              démarchage téléphonique{" "}
+              <a
+                href="https://www.bloctel.gouv.fr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-600 underline"
+              >
+                bloctel.gouv.fr
+              </a>
+              .
             </p>
-            <ul className="list-disc list-inside space-y-2 ml-4">
-              <li>Répondre à vos demandes de contact et de devis</li>
-              <li>Vous mettre en relation avec des professionnels partenaires</li>
-              <li>Vous envoyer des informations sur nos services (avec votre consentement)</li>
-              <li>Améliorer nos services et notre site web</li>
-            </ul>
           </section>
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">
-              4. Base légale du traitement
+              4. Données traitées par {siteConfig.name}
             </h2>
             <p>
-              Le traitement de vos données personnelles est basé sur :
+              {siteConfig.name} ne traite que les messages que vous lui adressez directement par
+              e-mail ({siteConfig.contact.email}), pour y répondre. Ils sont conservés le temps
+              nécessaire à cette réponse, et au plus 3 ans après le dernier échange.
             </p>
-            <ul className="list-disc list-inside space-y-2 ml-4">
-              <li>Votre consentement explicite lors de la soumission du formulaire</li>
-              <li>L'exécution de mesures précontractuelles (réponse à votre demande de devis)</li>
-              <li>Notre intérêt légitime à améliorer nos services</li>
-            </ul>
+            <p>
+              La mesure d'audience du site est réalisée avec Rybbit, un outil sans cookie qui
+              produit des statistiques de visite anonymes (pages vues, provenance, type
+              d'appareil) et ne conserve pas votre adresse IP.
+            </p>
           </section>
 
           <section>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">
-              5. Conservation des données
+              5. Base légale
             </h2>
-            <p>
-              Vos données personnelles sont conservées :
-            </p>
             <ul className="list-disc list-inside space-y-2 ml-4">
-              <li>Pendant la durée nécessaire à la réponse à votre demande</li>
-              <li>Pendant une durée maximale de 3 ans à compter du dernier contact</li>
-              <li>Conformément aux obligations légales de conservation</li>
+              <li>
+                Demande de devis : votre consentement, recueilli par ViteUnDevis.com dans son
+                formulaire
+              </li>
+              <li>Réponse à vos e-mails : les mesures précontractuelles que vous sollicitez</li>
+              <li>Statistiques de visite anonymes : notre intérêt légitime à améliorer le site</li>
             </ul>
           </section>
 
@@ -108,20 +132,9 @@ export default function PolitiqueConfidentialitePage() {
               6. Partage des données
             </h2>
             <p>
-              Vos données personnelles peuvent être partagées avec :
-            </p>
-            <ul className="list-disc list-inside space-y-2 ml-4">
-              <li>
-                Des professionnels partenaires qualifiés pour répondre à votre demande de devis
-                ou d'intervention
-              </li>
-              <li>
-                Nos prestataires techniques (hébergeur, service d'email) dans le cadre strict de
-                l'exécution de leurs missions
-              </li>
-            </ul>
-            <p>
-              Nous ne vendons jamais vos données personnelles à des tiers à des fins commerciales.
+              {siteConfig.name} ne vend ni ne transmet de données personnelles. Les demandes de
+              devis sont transmises aux professionnels par ViteUnDevis.com, dans les conditions
+              décrites dans sa politique de confidentialité.
             </p>
           </section>
 
@@ -172,11 +185,23 @@ export default function PolitiqueConfidentialitePage() {
               8. Cookies
             </h2>
             <p>
-              Le site utilise des cookies techniques nécessaires au fonctionnement du site. Ces
-              cookies ne nécessitent pas votre consentement préalable.
+              Ce site ne dépose lui-même aucun cookie de suivi ou de publicité, et sa mesure
+              d'audience (Rybbit) fonctionne sans cookie.
             </p>
             <p>
-              Aucun cookie de tracking ou de publicité n'est utilisé sur ce site.
+              Le formulaire de demande de devis est chargé depuis viteundevis.com. Il fait appel à
+              des ressources externes (bibliothèque jQuery et police Roboto hébergées par Google) et
+              ViteUnDevis.com peut déposer ses propres cookies, notamment pour identifier le site
+              d'où provient la demande. Ces cookies relèvent de la{" "}
+              <a
+                href="https://www.viteundevis.com/societe/confidentialite.php"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-600 underline"
+              >
+                politique de ViteUnDevis.com
+              </a>
+              .
             </p>
           </section>
 
@@ -201,9 +226,6 @@ export default function PolitiqueConfidentialitePage() {
             </p>
             <p>
               <strong>Email :</strong> {siteConfig.contact.email}
-            </p>
-            <p>
-              <strong>Téléphone :</strong> {siteConfig.contact.phone}
             </p>
           </section>
 

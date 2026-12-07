@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import CityList from "@/components/CityList";
 import JsonLd from "@/components/JsonLd";
@@ -71,9 +71,9 @@ export default function Home() {
                 <span className="text-primary-200">Protégez votre installation</span>
               </h1>
               <p className="text-xl md:text-2xl text-primary-100 mb-8 leading-relaxed">
-                Installation, entretien et dépannage d'adoucisseurs d'eau dans tout le département
-                de l'{siteConfig.departement.departementName}. Devis gratuit et intervention rapide à{" "}
-                {highlightedCities} et partout dans le 89.
+                Installation, entretien ou dépannage d'adoucisseur d'eau dans l'
+                {siteConfig.departement.departementName} : comparez gratuitement jusqu'à 3 devis de
+                professionnels de votre secteur, à {highlightedCities} et partout dans le 89.
               </p>
               <div className="flex flex-wrap gap-4 mb-8">
                 <div className="flex items-center gap-2">
@@ -106,7 +106,7 @@ export default function Home() {
                       d="M5 13l4 4L19 7"
                     />
                   </svg>
-                  <span>Intervention rapide</span>
+                  <span>Jusqu'à 3 devis</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <svg
@@ -122,7 +122,7 @@ export default function Home() {
                       d="M5 13l4 4L19 7"
                     />
                   </svg>
-                  <span>Professionnels certifiés</span>
+                  <span>Sans engagement</span>
                 </div>
               </div>
             </div>
@@ -131,9 +131,14 @@ export default function Home() {
                 Demandez votre devis gratuit
               </h2>
               <p className="text-gray-600 mb-6">
-                Remplissez le formulaire et recevez un devis personnalisé sous 24h.
+                Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne, sans engagement.
               </p>
-              <LeadForm />
+              <a
+                href="#devis"
+                className="block w-full text-center bg-primary-600 text-white px-6 py-3 rounded-lg hover:bg-primary-700 transition font-medium"
+              >
+                Démarrer ma demande de devis
+              </a>
             </div>
           </div>
         </div>
@@ -261,8 +266,8 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">Installation professionnelle</h3>
               <p className="text-gray-600">
-                Installation rapide (2-4h) par nos professionnels certifiés. Mise en service
-                immédiate.
+                Pose en 2 à 4 h en moyenne par un professionnel. L'adoucisseur est
+                opérationnel dès la mise en service.
               </p>
             </div>
 
@@ -284,8 +289,8 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">Entretien et SAV</h3>
               <p className="text-gray-600">
-                Service après-vente disponible. Contrats d'entretien pour garantir le bon
-                fonctionnement.
+                Les installateurs proposent un SAV et des contrats d'entretien pour garantir le
+                bon fonctionnement.
               </p>
             </div>
           </div>
@@ -296,7 +301,7 @@ export default function Home() {
       <Section className="bg-gray-50 py-16">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-4">
-            Nos services
+            Installation, entretien, dépannage
           </h2>
           <p className="text-center text-gray-600 mb-12 text-lg max-w-2xl mx-auto">
             Des solutions complètes pour tous vos besoins en adoucisseur d'eau
@@ -355,7 +360,7 @@ export default function Home() {
                 Dépannage
               </h3>
               <p className="text-gray-600 mb-4">
-                Intervention rapide dans le département pour réparer votre adoucisseur
+                Trouvez un professionnel pour réparer votre adoucisseur
               </p>
               <span className="text-primary-600 font-medium group-hover:underline">
                 En savoir plus →
@@ -480,11 +485,11 @@ export default function Home() {
       <Section className="bg-gray-50 py-16">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-4">
-            Nous intervenons dans tout l'{siteConfig.departement.departementName}
+            Devis d'adoucisseur dans tout l'{siteConfig.departement.departementName}
           </h2>
           <p className="text-center text-gray-600 mb-12 text-lg max-w-2xl mx-auto">
-            Installation et entretien d'adoucisseurs d'eau dans les principales villes du
-            département : {highlightedCities} et les communes voisines.
+            Des installateurs de votre secteur dans les principales villes du département :{" "}
+            {highlightedCities} et les communes voisines.
           </p>
           <CityList />
           <div className="text-center mt-8">
@@ -513,19 +518,21 @@ export default function Home() {
       </Section>
 
       {/* CTA Final Section */}
+      <div id="devis" className="scroll-mt-20">
       <Section className="bg-gradient-to-r from-primary-600 to-primary-700 text-white py-16">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Prêt à installer votre adoucisseur d'eau ?
           </h2>
           <p className="text-xl text-primary-100 mb-8">
-            Obtenez un devis gratuit et personnalisé en quelques minutes
+            Comparez jusqu'à 3 devis gratuits de professionnels de l'Yonne en quelques minutes
           </p>
-          <div className="bg-white rounded-lg shadow-2xl p-8 max-w-2xl mx-auto">
-            <LeadForm />
+          <div className="bg-white rounded-lg shadow-2xl p-8 max-w-2xl mx-auto text-left">
+            <DevisWidget refererCode="accueil" />
           </div>
         </div>
       </Section>
+      </div>
     </>
   );
 }

@@ -46,14 +46,12 @@ npm run dev
 │   ├── contact/            # Page contact
 │   ├── mentions-legales/
 │   ├── politique-confidentialite/
-│   ├── api/
-│   │   └── contact/        # Route API vers Formspree
 │   ├── robots.ts           # Configuration robots.txt
 │   └── sitemap.ts          # Génération sitemap.xml
 ├── components/             # Composants réutilisables
 │   ├── Header.tsx
 │   ├── Footer.tsx
-│   ├── LeadForm.tsx        # Formulaire de contact
+│   ├── DevisWidget.tsx     # Formulaire de devis ViteUnDevis (marque blanche)
 │   ├── CityList.tsx
 │   ├── FAQ.tsx
 │   ├── Section.tsx
@@ -105,20 +103,23 @@ export const metadata: Metadata = {
 
 Les textes sont directement dans les fichiers `page.tsx` de chaque route. Ils sont en français et peuvent être facilement modifiés.
 
-### Configurer le formulaire de contact
+### Formulaire de demande de devis (ViteUnDevis)
 
-Les formulaires `LeadForm` envoient désormais toutes les demandes vers Formspree à travers la route serveur `/api/contact`.  
-Cela évite d'exposer votre identifiant Formspree côté client tout en conservant une seule logique pour toutes les pages.
+Les demandes de devis passent par le widget « marque blanche » de ViteUnDevis
+(`components/DevisWidget.tsx`, partenaire 2433, catégorie 154 « Adoucisseur d'eau »).
+ViteUnDevis gère le formulaire, la case de consentement téléphonique (loi n° 2025-594)
+et la collecte des données : aucune donnée de lead ne transite par ce site.
 
-1. Créez un formulaire sur [Formspree](https://formspree.io) et récupérez l'identifiant du type `mzblabla`.
-2. Copiez le fichier `env.example` en `.env.local` puis renseignez votre identifiant :
-   ```
-   FORMSPREE_FORM_ID=votre_id_formspree
-   ```
-3. Relancez le serveur (`npm run dev`) pour que la variable soit prise en compte.
-4. Chaque soumission sera stockée dans votre tableau de bord Formspree (et vous pourrez activer les notifications email ☑️).
+- Un seul widget par page : l'identifiant du conteneur est imposé par le script.
+- `refererCode` identifie la page dans les statistiques de l'espace affilié.
+- Les leads doivent rester exclusifs à ViteUnDevis : pas d'autre formulaire ni de copie vers un tiers.
+- Quand une demande est envoyée, le widget appelle `vud_on_devis_sent` : le site envoie alors
+  l'événement Rybbit `devis_envoye`.
 
-Vous pouvez personnaliser les champs envoyés ou ajouter du routage supplémentaire dans `app/api/contact/route.ts`.
+### Mesure d'audience (Rybbit)
+
+Le script Rybbit (instance auto-hébergée `mesure.timevo.io`, sans cookie) est chargé
+directement dans `app/layout.tsx`.
 
 ## 📝 Ajouter un article de blog
 
@@ -179,13 +180,13 @@ Pour utiliser le domaine personnalisé `adoucisseur-yonne.fr`, configurez-le dan
 
 ## 📊 Génération de leads
 
-Le formulaire `LeadForm` est utilisé sur :
-- Page d'accueil (hero section)
+Le widget ViteUnDevis (`DevisWidget`) est affiché sur :
+- Page d'accueil (section finale, ancre `#devis`, le bloc du haut y renvoie)
 - Pages de service (en bas de page)
 - Page contact
 - Pages de ville
 
-Toutes les soumissions passent par `/api/contact` qui doit être configuré pour envoyer les emails.
+Les leads sont vendus par ViteUnDevis et suivis dans l'espace affilié (statistiques par site et par `refererCode`).
 
 ## 🛠️ Commandes disponibles
 
@@ -235,7 +236,7 @@ Pour toute question ou modification, consultez la documentation Next.js :
 ## 📝 Notes importantes
 
 - Les coordonnées de contact dans `config/site.ts` sont des placeholders à remplacer
-- Le formulaire est prêt pour Formspree : pensez juste à définir `FORMSPREE_FORM_ID`
+- Les demandes de devis passent par le widget ViteUnDevis (voir plus haut)
 - Les textes sont génériques et peuvent être personnalisés selon vos besoins
 - Les images peuvent être ajoutées dans `public/` et utilisées avec `next/image`
 

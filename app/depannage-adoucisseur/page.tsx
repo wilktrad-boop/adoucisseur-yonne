@@ -1,22 +1,22 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Dépannage adoucisseur d'eau dans l'Yonne - Réparation et intervention d'urgence",
+  title: "Dépannage adoucisseur d'eau dans l'Yonne – devis gratuit",
   description:
-    "Service de dépannage et réparation d'adoucisseurs d'eau dans l'Yonne. Intervention rapide pour tous types de pannes. Disponible à Auxerre, Sens, Joigny, Avallon et tout le 89.",
+    "Dépannage et réparation d'adoucisseur d'eau dans l'Yonne : décrivez la panne et comparez jusqu'à 3 devis de professionnels. Auxerre, Sens, Joigny et tout le 89.",
   alternates: {
     canonical: "/depannage-adoucisseur",
   },
   openGraph: {
-    title: "Dépannage adoucisseur d'eau dans l'Yonne - Réparation et intervention d'urgence",
+    title: "Dépannage adoucisseur d'eau dans l'Yonne – devis gratuit",
     description:
-      "Service de dépannage et réparation d'adoucisseurs d'eau dans l'Yonne. Intervention rapide.",
+      "Dépannage et réparation d'adoucisseur d'eau dans l'Yonne : jusqu'à 3 devis de professionnels de votre secteur.",
     url: `${siteConfig.domain}/depannage-adoucisseur`,
   },
 };
@@ -34,7 +34,7 @@ const serviceSchema = {
     name: siteConfig.departement.departementName,
   },
   description:
-    "Service de dépannage et réparation d'adoucisseurs d'eau dans le département de l'Yonne. Intervention rapide.",
+    "Mise en relation avec des professionnels du dépannage d'adoucisseurs d'eau dans le département de l'Yonne.",
 };
 
 export default function DepannagePage() {
@@ -47,9 +47,10 @@ export default function DepannagePage() {
           Dépannage d'adoucisseur d'eau dans l'Yonne
         </h1>
         <p className="text-lg text-gray-700 max-w-3xl">
-          Votre adoucisseur d'eau ne fonctionne plus correctement ? Notre service de dépannage
-          intervient rapidement dans tout l'{siteConfig.departement.departementName} pour diagnostiquer et réparer votre appareil.
-          Intervention d'urgence disponible pour les pannes critiques.
+          Votre adoucisseur d'eau ne fonctionne plus correctement ? Décrivez la panne : votre
+          demande est transmise à des professionnels du dépannage de votre secteur, partout dans
+          l'{siteConfig.departement.departementName}, qui vous recontactent pour diagnostiquer et
+          réparer l'appareil.
         </p>
       </Section>
 
@@ -149,8 +150,8 @@ export default function DepannagePage() {
                   remplacement de l'appareil si nécessaire
                 </li>
                 <li>
-                  <strong>Intervenir rapidement :</strong> Intervention sous 24 à 48h pour les
-                  pannes non urgentes, intervention d'urgence disponible
+                  <strong>Planifier l'intervention :</strong> le délai dépend du professionnel
+                  et de sa disponibilité — précisez l'urgence dans votre demande
                 </li>
                 <li>
                   <strong>Garantir la réparation :</strong> Travaux garantis avec pièces de
@@ -170,19 +171,19 @@ export default function DepannagePage() {
 
           <section>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Intervention d'urgence dans l'Yonne
+              Panne urgente : les bons réflexes
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Pour les pannes critiques (fuite importante, eau salée, panne totale), nous
-                proposons un service d'intervention d'urgence disponible dans tout le département :
+                En cas de panne critique (fuite importante, eau salée, panne totale), voici
+                comment limiter les dégâts en attendant le professionnel :
               </p>
               <div className="bg-primary-50 p-6 rounded-lg">
                 <ul className="list-disc list-inside space-y-2">
-                  <li>Intervention sous 24h pour les urgences</li>
-                  <li>Disponibilité à Auxerre, Sens, Joigny, Avallon, Migennes, Tonnerre et partout dans le 89</li>
-                  <li>Diagnostic rapide et solution immédiate si possible</li>
-                  <li>Devis transparent avant toute intervention</li>
+                  <li>Fermez la vanne d'arrivée ou passez l'adoucisseur en position bypass</li>
+                  <li>Débranchez l'appareil en cas de fuite près de la prise électrique</li>
+                  <li>Signalez l'urgence dans votre demande de devis</li>
+                  <li>Exigez un devis écrit avant toute intervention</li>
                 </ul>
               </div>
             </div>
@@ -206,10 +207,10 @@ export default function DepannagePage() {
               </ul>
               <p>
                 Un professionnel peut vous conseiller sur l'opportunité de réparer ou de remplacer
-                votre adoucisseur en fonction de votre situation. Si un remplacement est nécessaire, découvrez nos{" "}
+                votre adoucisseur en fonction de votre situation. Si un remplacement est nécessaire, consultez la page{" "}
                 <Link href="/adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
-                  services d'installation d'adoucisseur dans l'Yonne
-                </Link> et consultez nos{" "}
+                  installation d'adoucisseur dans l'Yonne
+                </Link> et les{" "}
                 <Link href="/prix-adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
                   tarifs pour l'achat et la pose d'un adoucisseur
                 </Link>.
@@ -223,8 +224,8 @@ export default function DepannagePage() {
             </h2>
             <div className="text-gray-700 space-y-4">
               <p>
-                Notre réseau intervient pour le dépannage d'adoucisseurs d'eau dans l'ensemble
-                de l'Yonne. Chaque zone présente des caractéristiques d'eau différentes :
+                Vous pouvez demander des devis de dépannage d'adoucisseur partout dans
+                l'Yonne. Chaque zone présente des caractéristiques d'eau différentes :
               </p>
               <ul className="grid grid-cols-2 md:grid-cols-3 gap-3 mt-4">
                 {[
@@ -246,8 +247,8 @@ export default function DepannagePage() {
                 ))}
               </ul>
               <p className="mt-4">
-                Votre ville ne figure pas dans cette liste ? Contactez-nous : nos techniciens
-                couvrent l'intégralité du département de l'Yonne (89).
+                Votre ville ne figure pas dans cette liste ? La demande de devis est ouverte à
+                toutes les communes de l'Yonne (89).
               </p>
             </div>
           </section>
@@ -264,11 +265,11 @@ export default function DepannagePage() {
             Besoin d'une intervention de dépannage ?
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Contactez-nous pour une intervention rapide de dépannage de votre adoucisseur d'eau
-            dans l'Yonne. Nous intervenons dans tout le département.
+            Décrivez la panne de votre adoucisseur d'eau : votre demande est transmise à des
+            professionnels du dépannage dans l'Yonne, qui vous recontactent.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="depannage" />
           </div>
         </div>
       </Section>

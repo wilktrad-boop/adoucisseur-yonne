@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumb from "@/components/Breadcrumb";
 import { siteConfig } from "@/config/site";
@@ -27,9 +27,8 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: siteConfig.name,
   description:
-    "Installation d'osmoseurs et adoucisseurs d'eau à Auxerre et dans l'Yonne. Solutions contre les PFAS et le calcaire.",
+    "Mise en relation avec des installateurs d'osmoseurs et d'adoucisseurs d'eau à Auxerre et dans l'Yonne. Solutions contre les PFAS et le calcaire.",
   url: `${siteConfig.domain}/pfas-pesticides-eau-auxerre`,
-  telephone: departementConfig.contact.phone,
   email: departementConfig.contact.email,
   areaServed: {
     "@type": "City",
@@ -71,7 +70,7 @@ const faqSchema = {
       name: "Quel est le prix d'un osmoseur à Auxerre ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Un osmoseur sous-évier coûte généralement entre 300€ et 800€ à l'achat, avec une installation de 150€ à 300€. L'entretien annuel (remplacement des filtres et membrane) représente environ 80€ à 150€ par an. Contactez-nous pour un devis gratuit adapté à votre logement.",
+        text: "Un osmoseur sous-évier coûte généralement entre 300€ et 800€ à l'achat, avec une installation de 150€ à 300€. L'entretien annuel (remplacement des filtres et membrane) représente environ 80€ à 150€ par an. Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne, adaptés à votre logement.",
       },
     },
     {
@@ -313,7 +312,7 @@ export default function PfasPesticidesEauAuxerrePage() {
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-gray-900 mb-8">
-            Nos services à Auxerre et dans l&apos;Yonne
+            Solutions à Auxerre et dans l&apos;Yonne
           </h2>
           <div className="grid sm:grid-cols-3 gap-4">
             {[
@@ -368,7 +367,7 @@ export default function PfasPesticidesEauAuxerrePage() {
               },
               {
                 q: "Quel est le prix d'un osmoseur à Auxerre ?",
-                r: "Un osmoseur sous-évier coûte entre 300€ et 800€ selon le modèle, plus 150€ à 300€ d'installation. L'entretien annuel (filtres + membrane) représente 80 à 150€. Contactez-nous pour un devis gratuit.",
+                r: "Un osmoseur sous-évier coûte entre 300€ et 800€ selon le modèle, plus 150€ à 300€ d'installation. L'entretien annuel (filtres + membrane) représente 80 à 150€. Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne.",
               },
               {
                 q: "Qu'est-il arrivé avec les pesticides dans l'eau d'Auxerre en 2025 ?",
@@ -400,11 +399,11 @@ export default function PfasPesticidesEauAuxerrePage() {
               Protégez votre eau à Auxerre
             </h2>
             <p className="text-center text-gray-600 mb-8">
-              Devis gratuit pour l&apos;installation d&apos;un osmoseur, d&apos;un adoucisseur ou d&apos;une
-              solution combinée. Réponse sous 24h.
+              Comparez gratuitement jusqu&apos;à 3 devis de professionnels pour l&apos;installation
+              d&apos;un osmoseur, d&apos;un adoucisseur ou d&apos;une solution combinée.
             </p>
             <div className="bg-white p-8 rounded-xl shadow-lg">
-              <LeadForm villePreselectionnee="Auxerre" />
+              <DevisWidget refererCode="pfas-auxerre" />
             </div>
           </div>
         </Section>
@@ -414,14 +413,14 @@ export default function PfasPesticidesEauAuxerrePage() {
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Nos services dans l&apos;Yonne
+            Autres solutions et services dans l&apos;Yonne
           </h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { href: "/adoucisseur", title: "Installation adoucisseur", desc: "Pose complète et mise en service" },
               { href: "/osmoseur-yonne", title: "Osmoseur et filtration", desc: "Filtre PFAS, pesticides, nitrates" },
               { href: "/entretien-adoucisseur", title: "Entretien", desc: "Maintenance et révision régulière" },
-              { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Intervention rapide en cas de panne" },
+              { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Trouver un professionnel en cas de panne" },
             ].map((service) => (
               <Link
                 key={service.href}

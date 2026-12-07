@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumb from "@/components/Breadcrumb";
 import FAQ from "@/components/FAQ";
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Détartrage et traitement anti-calcaire dans l'Yonne",
     description:
-      "Détartrage professionnel et solutions anti-calcaire durables dans l'Yonne. Intervention rapide et devis gratuit.",
+      "Détartrage professionnel et solutions anti-calcaire durables dans l'Yonne. Comparez jusqu'à 3 devis gratuits.",
     url: `${siteConfig.domain}/detartrage-yonne`,
   },
 };
@@ -31,14 +31,13 @@ const serviceSchema = {
     "@type": "HomeAndConstructionBusiness",
     name: siteConfig.name,
     url: siteConfig.domain,
-    telephone: departementConfig.contact.phone,
   },
   areaServed: {
     "@type": "AdministrativeArea",
     name: `${departementConfig.departementName} (${departementConfig.departementNumber})`,
   },
   description:
-    "Détartrage professionnel de chauffe-eau, canalisations et robinetterie dans l'Yonne. Installation d'adoucisseur pour prévenir le calcaire.",
+    "Mise en relation avec des professionnels du détartrage (chauffe-eau, canalisations, robinetterie) et de l'installation d'adoucisseurs dans l'Yonne.",
 };
 
 const faqItems = [
@@ -55,7 +54,7 @@ const faqItems = [
   {
     question: "Comment savoir si mes canalisations sont entartrées ?",
     answer:
-      "Plusieurs signes indiquent un entartrage : baisse de pression d'eau, chauffe-eau qui met plus de temps à chauffer, traces blanches sur la robinetterie, bruit dans les canalisations, consommation d'énergie en hausse. Si vous constatez un ou plusieurs de ces signes, contactez-nous pour un diagnostic gratuit.",
+      "Plusieurs signes indiquent un entartrage : baisse de pression d'eau, chauffe-eau qui met plus de temps à chauffer, traces blanches sur la robinetterie, bruit dans les canalisations, consommation d'énergie en hausse. Si vous constatez un ou plusieurs de ces signes, demandez un diagnostic à un professionnel de votre secteur.",
   },
   {
     question: "Un adoucisseur évite-t-il le détartrage ?",
@@ -158,8 +157,8 @@ export default function DetartragePage() {
           </h1>
           <p className="text-xl text-orange-100 mb-8">
             Chauffe-eau entartré, pression en baisse, traces blanches ? L&apos;eau de l&apos;Yonne
-            (23 à 38 TH) est l&apos;une des plus calcaires de Bourgogne. Intervention rapide
-            pour détartrer vos équipements et solutions durables avec un adoucisseur.
+            (23 à 38 TH) est l&apos;une des plus calcaires de Bourgogne. Comparez les devis de
+            professionnels pour détartrer vos équipements ou installer un adoucisseur durable.
           </p>
           <div className="flex flex-wrap gap-4">
             <Link
@@ -278,7 +277,7 @@ export default function DetartragePage() {
       <Section className="py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-gray-900 mb-8">
-            Nos prestations de détartrage dans l&apos;Yonne
+            Prestations de détartrage dans l&apos;Yonne
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {prestations.map((item) => (
@@ -332,7 +331,7 @@ export default function DetartragePage() {
       {/* Services liés */}
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">Nos autres services</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Autres solutions et services</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { href: "/adoucisseur", title: "Installation adoucisseur", desc: "Prévenir le calcaire durablement" },
@@ -375,10 +374,10 @@ export default function DetartragePage() {
             </h2>
             <p className="text-center text-gray-600 mb-8">
               Détartrage ponctuel ou installation d&apos;un adoucisseur pour une solution
-              durable — nous vous conseillons selon votre situation. Réponse sous 24h.
+              durable : comparez gratuitement jusqu&apos;à 3 devis de professionnels de l&apos;Yonne.
             </p>
             <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
-              <LeadForm />
+              <DevisWidget refererCode="detartrage" />
             </div>
           </div>
         </Section>

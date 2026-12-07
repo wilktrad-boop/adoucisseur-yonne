@@ -39,8 +39,8 @@ export default function VillesPageClient() {
             Villes desservies {departementConfig.regionLabel}
           </h1>
           <p className="text-xl md:text-2xl text-primary-100 mb-8">
-            Nous intervenons dans tout le département de l'{departementConfig.departementName} pour
-            l'installation, l'entretien et le dépannage d'adoucisseurs d'eau
+            Comparez jusqu'à 3 devis de professionnels de l'{departementConfig.departementName} pour
+            l'installation, l'entretien ou le dépannage de votre adoucisseur d'eau
           </p>
 
           {/* Statistiques */}
@@ -169,14 +169,14 @@ export default function VillesPageClient() {
             Vous ne trouvez pas votre ville dans la liste ?
           </h3>
           <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
-            Nous intervenons dans de nombreuses autres communes de l'{departementConfig.departementName}. Notre réseau de
-            professionnels couvre tout le département pour vous garantir un service de qualité.
+            La demande de devis est ouverte à toutes les communes de l'{departementConfig.departementName} :
+            elle est transmise à des installateurs de votre secteur.
           </p>
           <a
             href="/contact"
             className="inline-block bg-primary-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-700 transition shadow-md hover:shadow-lg"
           >
-            Contactez-nous pour vérifier
+            Faire ma demande de devis
           </a>
         </div>
       </Section>

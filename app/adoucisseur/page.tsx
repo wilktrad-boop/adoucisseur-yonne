@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
-import LeadForm from "@/components/LeadForm";
+import DevisWidget from "@/components/DevisWidget";
 import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import RelatedServices from "@/components/RelatedServices";
@@ -10,14 +10,14 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Adoucisseur d'eau dans l'Yonne (89) — Installation, devis gratuit",
   description:
-    "Installez un adoucisseur d'eau dans l'Yonne : eau dure 23-38 TH à Auxerre, Sens, Joigny, Avallon. Devis gratuit sous 24h, intervention dans tout le département 89.",
+    "Installez un adoucisseur d'eau dans l'Yonne : eau dure 23-38 TH à Auxerre, Sens, Joigny, Avallon. Comparez jusqu'à 3 devis gratuits d'installateurs du 89.",
   alternates: {
     canonical: "/adoucisseur",
   },
   openGraph: {
     title: "Adoucisseur d'eau dans l'Yonne (89) — Installation, devis gratuit",
     description:
-      "Installation d'adoucisseur dans l'Yonne : eau dure 23-38 TH. Auxerre, Sens, Joigny, Avallon. Devis gratuit sous 24h.",
+      "Installation d'adoucisseur dans l'Yonne : eau dure 23-38 TH. Auxerre, Sens, Joigny, Avallon. Jusqu'à 3 devis gratuits.",
     url: `${siteConfig.domain}/adoucisseur`,
   },
 };
@@ -31,7 +31,7 @@ const faqItems = [
   {
     question: "Combien coûte un adoucisseur d'eau dans l'Yonne ?",
     answer:
-      "Le prix d'un adoucisseur installé dans l'Yonne varie entre 900 € et 2 500 € fourni et posé selon la capacité de l'appareil, le nombre d'occupants et la dureté locale de l'eau. Nous établissons un devis gratuit et personnalisé sous 24h. Pour Auxerre et sa double problématique (calcaire + PFAS), la combinaison adoucisseur + osmoseur représente la solution la plus complète.",
+      "Le prix d'un adoucisseur installé dans l'Yonne varie entre 900 € et 2 500 € fourni et posé selon la capacité de l'appareil, le nombre d'occupants et la dureté locale de l'eau. Comparez gratuitement jusqu'à 3 devis d'installateurs de votre secteur pour connaître le prix exact. Pour Auxerre et sa double problématique (calcaire + PFAS), la combinaison adoucisseur + osmoseur représente la solution la plus complète.",
   },
   {
     question: "L'eau d'Auxerre est-elle particulièrement dure ?",
@@ -41,17 +41,17 @@ const faqItems = [
   {
     question: "Peut-on installer un adoucisseur à Sens ou Joigny ?",
     answer:
-      "Oui, nous intervenons dans toutes les communes de l'Yonne. Le Nord Yonne (Sens 28-38 TH, Joigny 26-37 TH) présente l'eau la plus dure du département. À ces niveaux, un adoucisseur est fortement recommandé pour protéger vos équipements électroménagers, canalisations et chauffe-eau. Devis gratuit sous 24h.",
+      "Oui, la demande de devis couvre toutes les communes de l'Yonne. Le Nord Yonne (Sens 28-38 TH, Joigny 26-37 TH) présente l'eau la plus dure du département. À ces niveaux, un adoucisseur est fortement recommandé pour protéger vos équipements électroménagers, canalisations et chauffe-eau. Comparez jusqu'à 3 devis gratuits d'installateurs de votre secteur.",
   },
   {
     question: "Peut-on installer un adoucisseur en appartement dans l'Yonne ?",
     answer:
-      "Oui, l'installation est possible en appartement dès lors qu'on accède à l'arrivée d'eau froide du logement. Nos techniciens interviennent régulièrement dans les immeubles d'Auxerre, Sens et des communes de l'Yonne. Dans certaines copropriétés, une solution centralisée peut être envisagée avec l'accord du syndic.",
+      "Oui, l'installation est possible en appartement dès lors qu'on accède à l'arrivée d'eau froide du logement. C'est une installation courante dans les immeubles d'Auxerre, de Sens et des communes de l'Yonne. Dans certaines copropriétés, une solution centralisée peut être envisagée avec l'accord du syndic.",
   },
   {
-    question: "Quelle dureté d'eau recommandez-vous en sortie d'adoucisseur ?",
+    question: "Quelle dureté d'eau viser en sortie d'adoucisseur ?",
     answer:
-      "Un adoucisseur bien réglé produit une eau entre 8 et 15 TH. En dessous de 8 TH, l'eau peut être légèrement agressive pour les canalisations en cuivre. Nos techniciens règlent l'appareil précisément selon la dureté initiale mesurée chez vous et vos préférences d'utilisation.",
+      "Un adoucisseur bien réglé produit une eau entre 8 et 15 TH. En dessous de 8 TH, l'eau peut être légèrement agressive pour les canalisations en cuivre. L'installateur règle l'appareil selon la dureté initiale mesurée chez vous et vos préférences d'utilisation.",
   },
 ];
 
@@ -62,7 +62,6 @@ const serviceSchema = {
   provider: {
     "@type": "HomeAndConstructionBusiness",
     name: siteConfig.name,
-    telephone: siteConfig.contact.phone,
     url: siteConfig.domain,
   },
   areaServed: {
@@ -70,7 +69,7 @@ const serviceSchema = {
     name: "Yonne",
   },
   description:
-    "Installation d'adoucisseurs d'eau dans le département de l'Yonne. Devis gratuit et personnalisé.",
+    "Mise en relation avec des installateurs d'adoucisseurs d'eau dans le département de l'Yonne. Jusqu'à 3 devis gratuits.",
 };
 
 const faqSchema = {
@@ -133,9 +132,9 @@ export default function AdoucisseurPage() {
                 Installer un adoucisseur d'eau dans l'
                 {siteConfig.departement.departementName} permet de résoudre ces problèmes en réduisant
                 la dureté de l'eau, généralement à un niveau optimal entre 8 et 12°fH. Pour maintenir
-                votre adoucisseur en bon état, découvrez notre{" "}
+                votre adoucisseur en bon état, consultez la page{" "}
                 <Link href="/entretien-adoucisseur" className="text-primary-600 hover:text-primary-700 font-medium underline">
-                  service d'entretien d'adoucisseur dans l'Yonne
+                  entretien d'adoucisseur dans l'Yonne
                 </Link>.
               </p>
             </div>
@@ -256,11 +255,11 @@ export default function AdoucisseurPage() {
             Demandez un devis pour votre adoucisseur d'eau
           </h2>
           <p className="text-center text-gray-700 mb-8">
-            Obtenez un devis gratuit et personnalisé pour l'installation d'un adoucisseur d'eau
-            adapté à vos besoins dans l'Yonne.
+            Comparez gratuitement jusqu'à 3 devis de professionnels de l'Yonne pour l'installation
+            d'un adoucisseur d'eau adapté à votre logement.
           </p>
           <div className="bg-white p-8 rounded-lg shadow-lg">
-            <LeadForm />
+            <DevisWidget refererCode="adoucisseur" />
           </div>
         </div>
       </Section>

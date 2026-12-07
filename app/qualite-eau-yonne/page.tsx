@@ -76,7 +76,7 @@ const faqSchema = {
       name: "Comment connaître la dureté de l'eau de ma commune dans l'Yonne ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "La dureté de l'eau est disponible sur le site du gouvernement (eaufrance.fr) et sur des services comme toutsurmoneau.fr. Dans l'Yonne, les valeurs typiques sont : Auxerre 23-35 TH, Sens 28-38 TH, Joigny 26-36 TH, Avallon 24-34 TH, Tonnerre 25-35 TH. Nos techniciens peuvent réaliser un test de dureté gratuit lors d'un devis.",
+        text: "La dureté de l'eau est disponible sur le site du gouvernement (eaufrance.fr) et sur des services comme toutsurmoneau.fr. Dans l'Yonne, les valeurs typiques sont : Auxerre 23-35 TH, Sens 28-38 TH, Joigny 26-36 TH, Avallon 24-34 TH, Tonnerre 25-35 TH. Un installateur de votre secteur peut aussi mesurer la dureté chez vous avant de dimensionner l'adoucisseur.",
       },
     },
   ],
@@ -411,7 +411,7 @@ export default function QualiteEauYonnePage() {
               },
               {
                 q: "Comment connaître la dureté de l'eau de ma commune dans l'Yonne ?",
-                r: "Nos techniciens réalisent gratuitement un test de dureté lors de leur visite. Vous pouvez aussi consulter toutsurmoneau.fr ou eaufrance.fr avec votre code commune.",
+                r: "Consultez toutsurmoneau.fr ou eaufrance.fr avec votre code commune. Un installateur de votre secteur peut aussi mesurer la dureté chez vous avant de dimensionner l'adoucisseur.",
               },
             ].map((item) => (
               <details
@@ -435,7 +435,7 @@ export default function QualiteEauYonnePage() {
       <Section className="bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Nos interventions dans l&apos;{departementConfig.departementName}
+            Dureté de l&apos;eau par ville dans l&apos;{departementConfig.departementName}
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {villes.map((ville) => (
@@ -461,14 +461,14 @@ export default function QualiteEauYonnePage() {
       <Section className="py-12">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">
-            Nos services de traitement de l&apos;eau
+            Solutions de traitement de l&apos;eau
           </h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
             {[
               { href: "/adoucisseur", title: "Installation adoucisseur", desc: "Protégez vos canalisations du calcaire" },
               { href: "/osmoseur-yonne", title: "Osmoseur et filtration", desc: "Filtre PFAS, pesticides, nitrates" },
               { href: "/entretien-adoucisseur", title: "Entretien", desc: "Maintenance et révision régulière" },
-              { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Intervention rapide en cas de panne" },
+              { href: "/depannage-adoucisseur", title: "Dépannage", desc: "Trouver un professionnel en cas de panne" },
             ].map((service) => (
               <Link
                 key={service.href}
@@ -503,11 +503,11 @@ export default function QualiteEauYonnePage() {
       <Section className="bg-gray-50 py-12">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Testez la dureté de votre eau gratuitement
+            Votre eau est trop calcaire ?
           </h2>
           <p className="text-gray-600 mb-6">
-            Nos techniciens se déplacent dans tout l&apos;{departementConfig.departementName} pour
-            analyser votre eau et vous proposer la solution adaptée.
+            Comparez gratuitement jusqu&apos;à 3 devis d&apos;installateurs d&apos;adoucisseurs de votre
+            secteur, partout dans l&apos;{departementConfig.departementName}.
           </p>
           <Link
             href="/contact"
